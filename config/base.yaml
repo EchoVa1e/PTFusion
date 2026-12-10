@@ -1,0 +1,35 @@
+model_type: ptfusion_vit_large_patch16
+method_name: PTFusion
+upsample: true
+interval_tau: 4
+tau_shift_value: 2
+shift_window_size: 14
+
+device: cuda
+seed: 0
+batch_size: 2
+num_workers: 3
+lr: 1.3e-4
+min_lr: 1.0e-6
+weight_decay: 0.05
+epochs: 20
+warmup_epochs: 0
+load_start_epoch: 0
+pretrain_weight_path: checkpoints/mae_visualize_vit_large_ganloss.pth
+ckp_path: null
+output_dir: output
+log_dir: output/log
+
+VIF: true
+arbitrary_input_size: false
+VIF_dataset_dict:
+  LLVIP: datasets/LLVIP
+
+MEF: true
+MEF_dataset_dict:
+  SCIE: datasets/SCIE
+
+MFF: true
+MFF_dataset_dict:
+  RealMFF: datasets/RealMFF
+  MFI-WHU: datasets/MFI-WHU

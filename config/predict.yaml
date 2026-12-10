@@ -1,0 +1,12 @@
+model_type: ptfusion_vit_large_patch16
+upsample: true
+interval_tau: 4
+tau_shift_value: 2
+shift_window_size: 14
+
+device: auto
+checkpoint: checkpoints/checkpoint-17-TC_MoA_Base.pth
+output_dir: results
+tile_size: 0
+
+datasets: {}
