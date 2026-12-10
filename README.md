@@ -28,6 +28,13 @@ python main_train.py --config config/base.yaml
 
 Training saves checkpoints as `output/checkpoint-<epoch>-PTFusion.pth`.
 
-## Acknowledgments and licensing
+## Acknowledgments
 
-PTFusion builds on TC-MoA and MAE. The [MIT license](LICENSE) applies to original PTFusion contributions. MAE-derived files retain [CC BY-NC 4.0](licenses/MAE-LICENSE). Redistribution permission for TC-MoA-derived code is pending. [TC-MoA](https://github.com/YangSun22/TC-MoA) · [MAE](https://github.com/facebookresearch/mae)
+```
+@inproceedings{zhu2024taskcustomized,
+  title={Task-Customized Mixture of Adapters for General Image Fusion},
+  author={Pengfei Zhu and Yang Sun and Bing Cao and Qinghua Hu},
+  booktitle={Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition},
+  year={2024}
+}
+```
